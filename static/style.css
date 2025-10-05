@@ -1,0 +1,266 @@
+.game-container {
+    padding: 20px 0;
+}
+
+.color-box {
+    width: 20px;
+    height: 20px;
+    display: inline-block;
+    margin-right: 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.healthy { background-color: #44ff44; }
+.moderate { background-color: #aaff00; }
+.stressed { background-color: #ffaa00; }
+.critical { background-color: #ff4444; }
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 0.9em;
+}
+
+#farm-map {
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+    min-height: 400px;
+}
+
+.farm-parcel {
+    stroke: #333;
+    stroke-width: 2;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.farm-parcel:hover {
+    stroke-width: 3;
+    stroke: #007bff;
+    filter: brightness(1.1);
+}
+
+.parcel-label {
+    font-size: 11px;
+    font-weight: bold;
+    pointer-events: none;
+    text-anchor: middle;
+    fill: #333;
+    background: white;
+}
+
+.water-control {
+    background: #f8f9fa;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 10px 0;
+    border-left: 4px solid #007bff;
+}
+
+#game-log {
+    font-size: 0.85em;
+    max-height: 200px;
+    background: #f8f9fa;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.log-entry {
+    padding: 4px 0;
+    border-bottom: 1px solid #e9ecef;
+    line-height: 1.3;
+}
+
+.log-entry:last-child {
+    border-bottom: none;
+}
+
+.card {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    border: none;
+}
+
+.card-header {
+    font-weight: 600;
+}
+
+.btn {
+    transition: all 0.2s ease;
+}
+
+.btn:disabled {
+    opacity: 0.6;
+}
+
+.alert {
+    margin-bottom: 10px;
+}
+
+.form-range {
+    margin: 8px 0;
+}
+
+.text-muted {
+    font-size: 0.8em;
+}
+
+/* Responsive improvements */
+@media (max-width: 768px) {
+    .game-container {
+        padding: 10px 0;
+    }
+    
+    .card-body {
+        padding: 15px;
+    }
+    
+    #farm-map {
+        min-height: 300px;
+    }
+}
+
+/* Animation for map updates */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.02); }
+    100% { transform: scale(1); }
+}
+
+.map-update {
+    animation: pulse 0.5s ease-in-out;
+}
+
+/* Add to your existing CSS */
+.bg-nasa {
+    background: linear-gradient(135deg, #0b3d91 0%, #1e62d0 100%) !important;
+}
+
+.nasa-alert {
+    border-left: 4px solid #0b3d91;
+    background-color: #e8f4f8;
+    padding: 10px;
+    border-radius: 4px;
+    margin: 5px 0;
+}
+
+.satellite-view {
+    border: 2px solid #0b3d91;
+    border-radius: 8px;
+    padding: 10px;
+    background: #f8f9fa;
+}
+
+/* Rest of your existing CSS remains the same */
+.game-container {
+    padding: 20px 0;
+}
+
+.color-box {
+    width: 20px;
+    height: 20px;
+    display: inline-block;
+    margin-right: 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.healthy { background-color: #44ff44; }
+.moderate { background-color: #aaff00; }
+.stressed { background-color: #ffaa00; }
+.critical { background-color: #ff4444; }
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 0.9em;
+}
+
+#farm-map {
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+    min-height: 400px;
+}
+
+.farm-parcel {
+    stroke: #333;
+    stroke-width: 2;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.farm-parcel:hover {
+    stroke-width: 3;
+    stroke: #007bff;
+    filter: brightness(1.1);
+}
+
+.parcel-label {
+    font-size: 11px;
+    font-weight: bold;
+    pointer-events: none;
+    text-anchor: middle;
+    fill: #333;
+    background: white;
+}
+
+.water-control {
+    background: #f8f9fa;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 10px 0;
+    border-left: 4px solid #007bff;
+}
+
+#game-log {
+    font-size: 0.85em;
+    max-height: 200px;
+    background: #f8f9fa;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.log-entry {
+    padding: 4px 0;
+    border-bottom: 1px solid #e9ecef;
+    line-height: 1.3;
+}
+
+.log-entry:last-child {
+    border-bottom: none;
+}
+
+.card {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    border: none;
+}
+
+.card-header {
+    font-weight: 600;
+}
+
+.btn {
+    transition: all 0.2s ease;
+}
+
+.btn:disabled {
+    opacity: 0.6;
+}
+
+.alert {
+    margin-bottom: 10px;
+}
+
+.form-range {
+    margin: 8px 0;
+}
+
+.text-muted {
+    font-size: 0.8em;
+}

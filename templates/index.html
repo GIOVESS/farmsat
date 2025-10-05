@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8 text-center">
+        <h1 class="display-4 mb-4">Welcome to FarmSat</h1>
+        <p class="lead">Manage your farm using satellite data! Make irrigation decisions and watch your crops grow.</p>
+        
+        <div class="row mt-5">
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5>🌱 Monitor Crops</h5>
+                        <p>Watch crop health with color-coded NDVI maps</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5>💧 Manage Water</h5>
+                        <p>Make smart irrigation decisions with limited water</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5>📈 Learn & Improve</h5>
+                        <p>See how your choices affect crop health over time</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-5">
+            <a href="/game" class="btn btn-success btn-lg">Start Playing</a>
+        </div>
+    </div>
+</div>
+{% endblock %}
